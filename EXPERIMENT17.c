@@ -2,6 +2,7 @@
 int main()
 {
  printf("Name :-Akshay Sharma\nRoll Number :- 2610990226\n");   
+ int n, i, sum;
     printf("Enter the number : ");
     scanf("%d", &n);
     i=1;
